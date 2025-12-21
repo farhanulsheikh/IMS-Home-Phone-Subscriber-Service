@@ -49,3 +49,10 @@ function deleteSubscriber (req,res){
     } 
     return res.status(204).send()
 }
+
+
+module.exports= {
+    getSubscriber,
+    addOrUpdateSubscriber,
+    deleteSubscriber
+}

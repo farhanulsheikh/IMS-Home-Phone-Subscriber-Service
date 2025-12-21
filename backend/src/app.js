@@ -3,7 +3,7 @@ const app = express()
 
 
 //import Routes
-const subscriberRoutes = require('routes/subscriberRoutes.js')
+const subscriberRoutes = require('./routes/subscriberRoutes.js')
 
 
 
