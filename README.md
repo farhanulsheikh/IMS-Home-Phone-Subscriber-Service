@@ -50,7 +50,7 @@ IMS-Home-Phone-Subscriber-Service/
 ### Base URL
 ```
 
-[http://localhost:3000](http://localhost:3000)
+http://localhost:3000
 
 ```
 
