@@ -73,6 +73,28 @@ PUT /ims/subscriber/:phoneNumber
 
 ````
 
+
+
+**Path Parameters**
+
+| Name | Type | Description |
+|----|----|----|
+| phoneNumber | string | Unique phone number identifying the subscriber |
+
+**Request Body**
+
+A JSON request body **is required** and must contain the following fields:
+
+| Field | Type | Required | Description |
+|----|----|----|----|
+| username | string | yes | Subscriber username |
+| password | string | yes | Subscriber password |
+| domain | string | yes | IMS domain |
+| status | string | yes | Subscriber status (`ACTIVE`, `INACTIVE`, `SUSPENDED`) |
+| features | object | no | Provisioned subscriber features |
+
+
+
 Request body example:
 ```json
 {
